@@ -95,3 +95,24 @@ Will now generate the HTML
 
 </html>
 ```
+
+
+## Concatenation
+
+You can concatenate strings by setting multiple values for the `content` property:
+
+```css
+h1 {content: "String 1 ", "String 2"; }
+```
+
+Will generate the html `<h1>String 1 String 2</h1>`
+
+This is particularly useful when dealing with dynamic data (See the section on [external data](#) for a more information on this)
+
+For example, you might want to generate a welcome message in the format `<p>Welcome back, $name</p>`. Assuming `data(name)` contains the name of the logged in user, you can use the following to display the welcome message:
+
+```css
+p {content: "Welcome back, ", data(name); }
+```
+
+Note: This can also be done using the [pseudo-element :before](#)

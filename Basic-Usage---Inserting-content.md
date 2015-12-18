@@ -34,20 +34,19 @@ To insert content into an element, select the element with a CSS selector and th
 
 `style.tss`:
 
-```
+```css
 h1 {content: "Transphporm is awesome!" }
 ```
 
 `index.php`
 
-```
+```php
 $template = new \Transphporm\Builder('page.xml', 'style.tss');
 echo $template->output()->body;
 ```
 
 Which will print:
 
-```
 ```xml
 <!DOCTYPE html>
 <html>
@@ -70,7 +69,7 @@ Which will print:
 
 You can add as many rules to your `tss` file as you like. For example, changing `style.tss` to:
 
-```
+```css
 title {content: "Welcome to my website about Transphporm" }
 h1 {content: "Transphporm is awesome!" }
 ```

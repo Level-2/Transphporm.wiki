@@ -115,4 +115,4 @@ For example, you might want to generate a welcome message in the format `<p>Welc
 p {content: "Welcome back, ", data(name); }
 ```
 
-Note: This can also be done using the [pseudo-element :before](#)
+Note: This can also be done using the [pseudo-element :after](#)

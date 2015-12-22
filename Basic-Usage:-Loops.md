@@ -119,3 +119,128 @@ Which will generate the HTML
 This is because the `iteration()` function is available on any child node of the element which has a `repeat` property set.
 
 
+## Associative arrays
+
+Transphporm can also read the key of associative arrays using the `key()` function. *Note: The key function never takes any arguments*
+
+Consider the following:
+
+```php
+$data = [
+    'films' => [
+        'Pulp Fiction' => [
+            'year' => '1994',
+            'director' => 'Quentin Tarantino'
+         ],
+         'Jaws' => [
+             'year' => '1975',
+             'director' => 'Steven Spielberg'
+         ],
+         'Titanic' => [
+            'year' => '1997',
+            'director' => 'James Cameron'
+         ]
+    ]
+];
+```
+
+In this data structure, the film's name is the array key. You can print the key along with the iterated data. 
+
+HTML
+
+```xml
+<ul>
+    <li>
+       <h2>Title</h2>
+       <h3>Year</h3>
+       <p>Director</p>
+    </li>
+</ul>
+```
+
+TSS:
+
+```css
+ul li {repeat: data(films); }
+ul li h2 {content: key(); } /* Note the use of key() instead of iteration() to read the array key */
+ul li h3 {content: iteration(year); }
+ul li p {content: iteration(director) ;}
+```
+
+Which when put together using this PHP code:
+
+```php
+$template = new \Transphporm\Builder($xml, $tss);
+echo $template->output($data)->body;
+```
+
+Will print:
+
+```xml
+<ul>
+    <li>
+       <h2>Pulp Fiction</h2>
+       <h3>1994</h3>
+       <p>Quentin Tarantino</p>
+    </li>
+    <li>
+       <h2>Jaws</h2>
+       <h3>1975</h3>
+       <p>Steven Speilberg</p>
+    </li>
+    <li>
+       <h2>Titanic</h2>
+       <h3>1997</h3>
+       <p>James Cameron</p>
+    </li>
+</ul>
+```
+
+
+## Simple one dimensional arrays
+
+Transphporm also supports simple one dimensional arrays. Consider the following:
+
+
+```php
+$prices = [
+    'Apple' => '0.5',
+    'Pear' => '0.6',
+    'Melon' => '1.2'
+];
+
+$template->output($prices);
+```
+
+These can also be used with a basic repeat command using `key()` to read the array key an `iteration()` without any arguments to read the value.
+
+HTML
+
+```xml
+<table>
+    <thead>
+        <tr>
+            <th>Fruit</th>
+            <th>Price ($)</th>
+        </tr>
+    </thead>
+    <tbody>
+         <tr>
+            <td>name</td>
+            <td>price</td>
+        </tr>
+    </tbody>
+</table>
+```
+
+TSS:
+
+```css
+tbody tr {repeat: data(); }
+tbody td:nth-child(1) {content: key(); }
+tbody td:nth-child(2) {content: iteration(); }
+```
+
+Also note the use of `repeat: data()` to loop through the entire prices array rather than reading a specific key.
+
+This example uses `:nth-child()` to select each `td`. To see a list of available CSS selectors please check the [CSS Selectors page](https://github.com/Level-2/Transphporm/wiki/Basic-Usage:-CSS-Selectors)

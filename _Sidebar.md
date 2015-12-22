@@ -4,8 +4,8 @@
     2. [Inserting content](https://github.com/Level-2/Transphporm/wiki/Basic-Usage:-Inserting-content)
     3. [External data](#)
     4. [Loops](#)
-    5. [Pseudo-elements](#)
     5. [Conditional logic](#)
+    6. [Pseudo-elements](#)
 
 2. Additional features
     1. [HTML Attributes](#)

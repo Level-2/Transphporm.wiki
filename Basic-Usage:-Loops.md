@@ -240,7 +240,32 @@ tbody tr {repeat: data(); }
 tbody td:nth-child(1) {content: key(); }
 tbody td:nth-child(2) {content: iteration(); }
 ```
+Which will generate
 
-Also note the use of `repeat: data()` to loop through the entire prices array rather than reading a specific key.
+```xml
+<table>
+    <thead>
+        <tr>
+            <th>Fruit</th>
+            <th>Price ($)</th>
+        </tr>
+    </thead>
+    <tbody>
+         <tr>
+            <td>Apple</td>
+            <td>0.5</td>
+        </tr>
+         <tr>
+            <td>Pear</td>
+            <td>0.6</td>
+        </tr>
+         <tr>
+            <td>Melon</td>
+            <td>1.2</td>
+        </tr>
+    </tbody>
+</table>
+```
+Note the use of `repeat: data()` to loop through the entire prices array rather than reading a specific key.
 
 This example uses `:nth-child()` to select each `td`. To see a list of available CSS selectors please check the [CSS Selectors page](https://github.com/Level-2/Transphporm/wiki/Basic-Usage:-CSS-Selectors)

@@ -13,7 +13,7 @@ div:data[loggedin=false] {display: none;}
 will select any div's on the page if `loggedin` is set to false in the `data` object. This can be used with any selector (or chain of selectors). For example, a class name such as `.admin`:
 
 ```css
-.admin[loggedin=false] {display: none;}
+.admin:data[loggedin=false] {display: none;}
 ```
 
 This will hide any element with the class name `admin` when `loggedin` is set to false. `:data` always references the data variable that was assigned to the template:

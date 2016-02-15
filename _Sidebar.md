@@ -5,7 +5,7 @@
     3. [External data](https://github.com/Level-2/Transphporm/wiki/Basic-Usage:-Working-with-external-data)
     4. [Loops](https://github.com/Level-2/Transphporm/wiki/Basic-Usage:-Loops)
     5. [Conditional logic](https://github.com/Level-2/Transphporm/wiki/Basic-Usage:-Conditional-Logic)
-    6. [Pseudo-elements](#)
+    6. [Pseudo-elements](https://github.com/Level-2/Transphporm/wiki/Basic-Usage:-Pseudo-elements)
 
 2. Additional features
     1. [HTML Attributes](#)

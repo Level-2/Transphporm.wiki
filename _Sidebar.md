@@ -8,7 +8,7 @@
     6. [Pseudo-elements](https://github.com/Level-2/Transphporm/wiki/Basic-Usage:-Pseudo-elements)
 
 2. Additional features
-    1. [HTML Attributes](#)
+    1. [HTML Attributes](https://github.com/Level-2/Transphporm/wiki/HTML-Attributes)
     2. [HTTP Headers](#)
     3. [Partials](https://github.com/Level-2/Transphporm/wiki/Template-Partials)
     4. [Importing tss files](https://github.com/Level-2/Transphporm/wiki/Importing-tss-files)

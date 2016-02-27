@@ -9,7 +9,7 @@
 
 2. Additional features
     1. [HTML Attributes](https://github.com/Level-2/Transphporm/wiki/HTML-Attributes)
-    2. [HTTP Headers](#)
+    2. [HTTP Headers](https://github.com/Level-2/Transphporm/wiki/HTTP-Headers)
     3. [Partials](https://github.com/Level-2/Transphporm/wiki/Template-Partials)
     4. [Importing tss files](https://github.com/Level-2/Transphporm/wiki/Importing-tss-files)
     5. [Formatting data](#)

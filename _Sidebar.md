@@ -12,10 +12,10 @@
     2. [HTTP Headers](https://github.com/Level-2/Transphporm/wiki/HTTP-Headers)
     3. [Partials](https://github.com/Level-2/Transphporm/wiki/Template-Partials)
     4. [Importing tss files](https://github.com/Level-2/Transphporm/wiki/Importing-tss-files)
-    5. [Formatting data](#)
-    6. [Locales](#)
+    5. [Formatting data](https://github.com/Level-2/Transphporm/wiki/Formatting-data)
+    6. [Locales](https://github.com/Level-2/Transphporm/wiki/Locales)
 
 3. Complete examples
-    1. [Building an entire page](#)
-    2. [Build your own traditional template engine using TSS](#)
+    1. [Building an entire page](https://github.com/Level-2/Transphporm/wiki/Building-an-entire-page)
+    2. [Build your own traditional template engine using TSS](https://github.com/Level-2/Transphporm/wiki/Build-your-own-traditional-template-engine-using-TSS)
     

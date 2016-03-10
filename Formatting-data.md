@@ -1,1 +1,117 @@
-Place holder page.
+Transphporm supports formatting of data as its output. The syntax for formatting is this:
+
+
+```css
+
+h1 {content: "content of element"; format: [NAME-OF-FORMAT] [OPTIONAL ARGUMENT OF FORMAT];}
+```
+
+### String formatting
+
+Transphporm  currently supports the following formats for strings:
+
+- uppercase
+- lowercase
+- titlecase
+
+Examples:
+
+
+### String format: uppercase
+
+```php
+$xml = '
+<h1> </h1>
+';
+
+$tss = 'h1 {content: "TeSt"; format: uppercase}';
+
+$template = new \Transphporm\Builder($xml, $tss);
+
+echo $template->output()->body;
+```
+
+Prints:
+
+
+```html
+<h1>TEST</h1>
+
+```
+
+
+
+### String format: lowercase
+
+```php
+$xml = '
+<h1> </h1>
+';
+
+$tss = 'h1 {content: "TeSt"; format: lowercase}';
+
+$template = new \Transphporm\Builder($xml, $tss);
+
+echo $template->output()->body;
+```
+
+Prints:
+
+
+```html
+<h1>test</h1>
+
+```
+
+
+
+### String format: titlecase
+
+```php
+$xml = '
+<h1> </h1>
+';
+
+$tss = 'h1 {content: "test"; format: titlecase}';
+
+$template = new \Transphporm\Builder($xml, $tss);
+
+echo $template->output()->body;
+```
+
+Prints:
+
+
+```html
+<h1>Test</h1>
+
+```
+
+
+## Number formats
+
+Transphporm supports formatting numbers to a number of decimal places using the `decimal` format. You can specify the number of decimal places:
+
+
+### Number format: decimal
+
+
+```php
+$xml = '
+<h1> </h1>
+';
+
+$tss = 'h1 {content: "11.234567"; format: decimal 2}';
+
+$template = new \Transphporm\Builder($xml, $tss);
+
+echo $template->output()->body;
+```
+
+Prints:
+
+
+```html
+<h1>1.23</h1>
+
+```

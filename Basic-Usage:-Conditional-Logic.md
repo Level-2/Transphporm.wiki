@@ -119,9 +119,6 @@ ul li p {content: iteration(director) ;}
 PHP code
 
 ```php
-
-
-```php
 $data = [
     'films' => [
         'Pulp Fiction' => [

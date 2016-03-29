@@ -14,6 +14,7 @@
     4. [Importing tss files](https://github.com/Level-2/Transphporm/wiki/Importing-tss-files)
     5. [Formatting data](https://github.com/Level-2/Transphporm/wiki/Formatting-data)
     6. [Locales](https://github.com/Level-2/Transphporm/wiki/Locales)
+    7. [Additional Modules](https://github.com/Level-2/Transphporm/wiki/Extra-Modules)
 
 3. Complete examples
     1. [Building an entire page](https://github.com/Level-2/Transphporm/wiki/Building-an-entire-page)

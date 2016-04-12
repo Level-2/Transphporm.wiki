@@ -10,7 +10,7 @@ form input[type="text"]:attr(value) {content: data(attr(name))}
 
 ```
 
-If you store this in `form.tss` you can import it in another tss file using the code:
+If you store this in `form.tss` you can import it in another TSS file using the code:
 
 ```css
 @import 'form.tss';

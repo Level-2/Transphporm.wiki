@@ -129,5 +129,20 @@ Which will include a different block from
 
 # Unprecedented flexibility with partials
 
-Anything can be used as partial, you can use `element {content: template(filename, targetElement); }` to select any `targetElement` from any `file` and insert it into any matched `element` on the page. This is not possible in traditional template engine as anywhere you need to include a partial you must include code inside the template. 
+Anything can be used as partial.  You can use `element {content: template(filename, targetElement); }` to select any `targetElement` from any `file` and insert it into any matched `element` on the page. This is not possible in traditional template engine as anywhere you need to include a partial you must include code inside the template. 
 
+You could create an XML "include" capability using the `{content: template(filename, targetElement); }` syntax, as shown in the following example.
+
+In your layout XML file:
+
+```html
+<div>
+    <include href="foo.xml" />
+</div>
+```
+
+In your TSS file:
+
+```css
+include {content-mode: replace;  content: template(attr(href); }
+```

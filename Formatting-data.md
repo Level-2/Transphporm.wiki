@@ -13,6 +13,7 @@ Transphporm  currently supports the following formats for strings:
 - uppercase
 - lowercase
 - titlecase
+- nl2br
 
 Examples:
 
@@ -84,6 +85,27 @@ Prints:
 
 ```html
 <h1>Test</h1>
+
+```
+
+### String format: nl2br
+```php
+$xml = '
+<p></p>
+';
+
+$tss = 'p {content: "test1\ntest2"; format: nl2br}';
+
+$template = new \Transphporm\Builder($xml, $tss);
+
+echo $template->output()->body;
+```
+
+Prints:
+
+
+```html
+<p>test1<br/>test2</p>
 
 ```
 

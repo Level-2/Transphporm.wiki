@@ -44,6 +44,16 @@ Lorem ipsum
 
 The `div` with the class name `admin` will be hidden only if the data's loggedin property is set to false.
 
+### Alternate Syntax
+This tss from the first example
+```css
+div:data[loggedin=false] {display: none;}
+```
+could also be written as
+```css
+div:[data(loggedin)=false] {display: none;}
+```
+
 ## If-else
 
 This can be combined to write an if-else. For example, to show a different block depending on whether the user is logged in or not, you can do the following.

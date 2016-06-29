@@ -74,7 +74,7 @@ Output:
 
 
 
-### Direct decedent `foo > bar`
+### Direct descendent `foo > bar`
 
 
 

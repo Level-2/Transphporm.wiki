@@ -1,8 +1,6 @@
 Transphporm supports formatting of data as its output. The syntax for formatting is this:
 
-
 ```css
-
 h1 {content: "content of element"; format: [NAME-OF-FORMAT] [OPTIONAL ARGUMENT OF FORMAT];}
 ```
 
@@ -104,7 +102,6 @@ echo $template->output()->body;
 
 Prints:
 
-
 ```html
 <p>test1<br/>test2</p>
 
@@ -113,6 +110,25 @@ Prints:
 ### String format:  html
 
 Whenever you use a `content` string, the content is escaped by replacing HTML entities unless you set `format: html`.
+
+```php
+$xml = '<p></p>';
+
+$tss = 'p {content: "<h1>My Title</h1>"; format: html}';
+
+$template = new \Transphporm\Builder($xml, $tss);
+
+echo $template->output()->body;
+```
+
+Prints:
+
+
+```html
+<p><h1>test1</h1></p>
+
+```
+
 
 
 ## Number formats

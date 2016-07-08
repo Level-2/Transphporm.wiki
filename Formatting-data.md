@@ -14,6 +14,7 @@ Transphporm  currently supports the following formats for strings:
 - lowercase
 - titlecase
 - nl2br
+- html
 
 Examples:
 
@@ -108,6 +109,10 @@ Prints:
 <p>test1<br/>test2</p>
 
 ```
+
+### String format:  html
+
+Whenever you use a `content` string, the content is escaped by replacing HTML entities unless you set `format: html`.
 
 
 ## Number formats

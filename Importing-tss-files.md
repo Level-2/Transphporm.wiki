@@ -1,6 +1,6 @@
 # @import
 
-Like CSS, Transphporm supports `@import 'filename';` You can store common display logic in one place and include it in another tss file.
+Like CSS, Transphporm supports `@import 'filename';` You can store common display logic in one place and include it in another TSS file.
 
 For example, you can write a TSS file that re-populates form data from post using:
 

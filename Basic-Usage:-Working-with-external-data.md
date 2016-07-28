@@ -90,4 +90,4 @@ div.name {content: data(author.firstname), " ", data(author.surname); }
 ```
 
 ## N.B. Objects Using `__get()`
-If you are trying to access a property of an object with the magic method `__get()` then you must also set the magic method `__isset()`
+If you are trying to access a property of an object with the magic method `__get()` then you must also set the magic method `__isset()` (see [#88](https://github.com/Level-2/Transphporm/issues/88))

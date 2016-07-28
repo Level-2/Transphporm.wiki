@@ -88,3 +88,6 @@ Of course, you can also use concatenation to join them together:
 ```css
 div.name {content: data(author.firstname), " ", data(author.surname); }
 ```
+
+## N.B. Objects Using `__get()`
+If you are trying to access a property of an object with the magic method `__get()` then you must also set the magic method `__isset()`

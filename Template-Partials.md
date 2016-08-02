@@ -125,7 +125,7 @@ nav:data[isAdmin=true] {content: template('sidebar.xml', 'ul.admin'); }
 nav:data[isAdmin=false] {content: template('sidebar.xml', 'ul.standard'); }
 ```
 
-Which will include a different block from
+Which will include a different block from `sidebar.xml` depending on the value of `$data['isAdmin']`.
 
 # Unprecedented flexibility with partials
 

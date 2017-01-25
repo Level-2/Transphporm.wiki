@@ -144,5 +144,5 @@ In your layout XML file:
 In your TSS file:
 
 ```css
-include {content: template(attr(href); content-mode: replace; }
+include {content: template(attr(href)); content-mode: replace; }
 ```

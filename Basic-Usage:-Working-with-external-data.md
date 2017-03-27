@@ -25,7 +25,7 @@ Once you have passed some data to the template it can be referenced using Transp
 
 ```css
 span {content: data(name);}
-a {content: data(email);
+a {content: data(email);}
 ```
 
 Which, using this XML:

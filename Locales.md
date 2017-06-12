@@ -35,7 +35,7 @@ This will format the date using the date format specified in the locale. For enG
 <div>22/12/2015</div>
 ```
 
-Alternatively you can specify a format as the second parameter of the formatter:
+Alternatively you can specify a format as the second parameter of the formatter.  Valid formats are those used by the PHP `date` command, as described [in the manual](http://php.net/date).  Example:
 
 
 ```php

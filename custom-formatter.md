@@ -95,13 +95,8 @@ $xml = '
 
 $tss = 'h1 {content: "My string to format"; format: strToFileName true}';
 
-$template = new \Transphporm\Builder($xml, $tss,[
-        '\\Transphporm\\Module\\Basics',
-        '\\Transphporm\\Module\\Pseudo',
-        '\\Transphporm\\Module\\Format',
-        '\\YOURPROJECT\\Module\\Format',
-        '\\Transphporm\\Module\\Functions'
-    ]);
+$template = new \Transphporm\Builder($xml, $tss);
+$template->loadModule(new \YOURPROJECT\Module\Format);
 
 echo $template->output()->body;
 ```

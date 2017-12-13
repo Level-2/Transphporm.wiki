@@ -91,6 +91,8 @@ var {
 }
 ```
 
+*n.b. the PHP code that assigns the data would be the same as above*
+
 Breaking this down:
 
 `var` targets every `var` element on the page
@@ -100,4 +102,66 @@ Breaking this down:
 `data(attr(data))` takes the value for the `data` attribute and passes it to the data function, this will be equivalent to `data(accountname)` or `data(messagecount)` which will then be set to the content of the element
 
 `content-mode: replace` tells Transphporm to *replace* the matched `<var>` element with the data from the `content` attribute, rather than the default behaviour setting the element's content.
+
+
+## Conditional logic
+
+Perhaps we only want to display the log in message if the user is logged in, let's add another element called `<if>` with the attributes `val1` and `equals`:
+
+
+
+```html
+<header>
+   <nav>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="about/">About</a></li>
+            <li><a href="contact/">Contact</a></li>
+        <ul>
+
+        <if data="loggedin" equals="true">
+        <p>Welcome back <a class="accountname" href="profile/"><var data="accountname" /></a>, 
+           you have <a class="messages" href="/messages"><var data="messagecount" /></a> new messages</p>
+        </if>
+   </nav>
+</header>
+```
+
+Then add the TSS to check the condition:
+
+```css
+if[equals]:data[attr(data)=attr(equals)] { 
+   content-mode: replace;
+   content: content();
+}
+```
+
+This selector will match any `<if>` element where the contents of the `data` attribute match the contents of the `equals` attribute.
+
+Breaking this down:
+
+`if[equals]` selects any `if` element with an `equals` attribute.
+
+`attr(data)` reads the content of the if element's `data` attribute.
+
+`attr(equals)` reads the content of the if element's equals attribute
+
+`:data[attr(data)=attr(equals)]` will resolve to, for example `:data[loggedin=true]` 
+
+`content: content()` sets the content of the element to the current content of the element
+
+`content-mode: replace` tells transphporm to replace the entire `if` block with its contents
+
+
+*notequals* could be implemented in a similar way:
+
+```css
+if[notequals]:data[attr(data)!=attr(notequals)] { 
+   content-mode: replace;
+   content: content();
+}
+```
+
+And then use the if element with `data` and `equals` elements.
+
 

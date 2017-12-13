@@ -18,7 +18,7 @@
 
 3. Complete examples
     1. [Building an entire page](https://github.com/Level-2/Transphporm/wiki/Building-an-entire-page)
-    2. [Build your own traditional template engine using TSS](https://github.com/Level-2/Transphporm/wiki/Build-your-own-traditional-template-engine-using-TSS)
+    2. [Build your own traditional template engine using TSS](https://github.com/Level-2/Transphporm/wiki/Build-your-own-traditional-template-engine-using-Transphporm)
     
 4. Customization
     1. [Properties](https://github.com/Level-2/Transphporm/wiki/custom-properties)

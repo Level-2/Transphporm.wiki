@@ -8,7 +8,7 @@ Although this is discouraged, this example shows how flexible Transphporm can be
 
 The most basic feature a template system needs is a method of replacing content on the page with data. E.g. a marker for displaying the name of the logged in user
 
-With transphporm this would normally be handled by targetting the element that needs replacing. For example:
+With transphporm this would normally be handled by targeting the element that needs replacing. For example:
 
 ```html
 <header>
@@ -63,7 +63,7 @@ This could be expressed using a traditional template engine using code similar t
 </header>
 ```
 
-The template system would then `preg_replace` `{{accountname}}` and `{{messagecount}}`. Although Transphporm cannot do a textual find/replace it achieve the same thing using elements. Using Transphporm you could create *elements* which will be replaced.
+The template system would then `preg_replace` `{{accountname}}` and `{{messagecount}}`. Although Transphporm cannot do a textual find/replace it can achieve the same thing using elements. Using Transphporm you could create *elements* which will be replaced.
 
 We'll create the element *var* and replace it later on:
 
@@ -82,7 +82,7 @@ We'll create the element *var* and replace it later on:
 </header>
 ```
 
-Then, a generic TSS stylesheet can be applied to every page and used to replace and `<var>` element:
+Then, a generic TSS stylesheet can be applied to every page and used to replace any `<var>` element:
 
 ```css
 var {
@@ -92,6 +92,8 @@ var {
 ```
 
 Breaking this down:
+
+`var` targets every `var` element on the page
 
 `attr(data)` reads the contents of the `data` attribute for the `var` element (in our example, this will either resolve to `accountname` or `messagecount`).
 

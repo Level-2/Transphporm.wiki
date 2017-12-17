@@ -87,7 +87,7 @@ You can supply the `relative` formatter to a date, which will display things lik
 - "In 3 months"
 - "In 10 years"
 
-Use the `format: date "d/m/Y" relative;` directive to select this option.  The strings are specified in the locale.
+Use the `format: date relative;` directive to select this option.  The strings are specified in the locale.
 
 
 ## Importing other files

@@ -25,3 +25,6 @@
     2. [Functions](https://github.com/Level-2/Transphporm/wiki/custom-functions)
     3. [Pseudo](https://github.com/Level-2/Transphporm/wiki/custom-pseudo)
     4. [Formatter](https://github.com/Level-2/Transphporm/wiki/custom-formatter)
+
+5. TSS API
+    1. [Complete list of properties and values](https://github.com/Level-2/Transphporm/wiki/properties)

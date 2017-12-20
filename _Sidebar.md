@@ -27,4 +27,4 @@
     4. [Formatter](https://github.com/Level-2/Transphporm/wiki/custom-formatter)
 
 5. TSS API
-    1. [Complete list of properties and values](https://github.com/Level-2/Transphporm/wiki/properties)
+    1. [Complete list of properties and values](https://github.com/Level-2/Transphporm/wiki/List-of-available-TSS-properties-and-available-values)

@@ -1,8 +1,12 @@
-Transphporm supports formatting of data as its output. The syntax for formatting is this:
+Transphporm supports formatting of data as its output. The general syntax for formatting is this:
 
 ```css
 h1 {content: "content of element"; format: [NAME-OF-FORMAT] [OPTIONAL ARGUMENT OF FORMAT];}
 ```
+
+### Supported formats
+- [String](#string-formats)
+- [Number](#number-formats)
 
 ## String formats
 

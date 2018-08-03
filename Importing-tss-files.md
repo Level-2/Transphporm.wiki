@@ -16,4 +16,37 @@ If you store this in `form.tss` you can import it in another TSS file using the 
 @import 'form.tss';
 ```
 
+
+## Further example
+
+`imported.tss` 
+
+```css
+h1 {content: "From imported tss"}
+```
+
+
+```php
+$xml = '
+<h1> </h1>
+<div> </div>
+';
+
+$tss = "
+	@import 'imported.tss';
+	div {content: 'From main tss'}
+";
+
+$template = new \Transphporm\Builder($xml, $tss);
+
+echo $template->output()->body;
+```
+
+Output:
+
+```html
+<h1>From imported tss</h1>
+<div>From main tss</div>
+```
+
 For information on how this works, see the section on [populating forms](#).

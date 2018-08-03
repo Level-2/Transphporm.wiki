@@ -17,7 +17,7 @@ If you store this in `form.tss` you can import it in another TSS file using the 
 ```
 
 
-## Further example
+## Example
 
 `imported.tss` 
 

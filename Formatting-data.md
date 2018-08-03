@@ -4,7 +4,7 @@ Transphporm supports formatting of data as its output. The syntax for formatting
 h1 {content: "content of element"; format: [NAME-OF-FORMAT] [OPTIONAL ARGUMENT OF FORMAT];}
 ```
 
-### String formatting
+## String formats
 
 Transphporm  currently supports the following formats for strings:
 

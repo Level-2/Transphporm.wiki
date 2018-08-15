@@ -185,6 +185,9 @@ echo $template->output()->body . PHP_EOL;
 
 $template->setLocale('frFR');
 echo $template->output()->body . PHP_EOL;
+
+$template->setLocale('deDE');
+echo $template->output()->body . PHP_EOL;
 ```
 
 Prints:

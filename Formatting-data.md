@@ -169,7 +169,6 @@ Prints:
 Transphporm supports formatting currency to a locale-specific number of decimal places, digit separators and a currency symbol in the locale position.
 
 ```php
-setlocale(LC_MONETARY, 'en_US.UTF-8');
 $xml = '
 <h1> </h1>
 ';
@@ -177,6 +176,7 @@ $xml = '
 $tss = 'h1 {content: "11.234567"; format: currency}';
 
 $template = new \Transphporm\Builder($xml, $tss);
+$template->setLocale('enUS');
 
 echo $template->output()->body;
 ```

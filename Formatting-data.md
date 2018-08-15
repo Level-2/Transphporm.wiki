@@ -176,15 +176,23 @@ $xml = '
 $tss = 'h1 {content: "11.234567"; format: currency}';
 
 $template = new \Transphporm\Builder($xml, $tss);
-$template->setLocale('enUS');
 
-echo $template->output()->body;
+$template->setLocale('enUS');
+echo $template->output()->body . PHP_EOL;
+
+$template->setLocale('enGB');
+echo $template->output()->body . PHP_EOL;
+
+$template->setLocale('frFR');
+echo $template->output()->body . PHP_EOL;
 ```
 
 Prints:
 
 
 ```html
-<h1>$11.23</h1>
-
+<h1>$1,234.57</h1>
+<h1>£1,234.57</h1>
+<h1>1 234,57€</h1>
+<h1>1,234.57€</h1>
 ```

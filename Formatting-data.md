@@ -7,6 +7,7 @@ h1 {content: "content of element"; format: [NAME-OF-FORMAT] [OPTIONAL ARGUMENT O
 ### Supported formats
 - [String](#string-formats)
 - [Number](#number-formats)
+- [Currency](#currency-formats)
 
 ## String formats
 
@@ -160,5 +161,30 @@ Prints:
 
 ```html
 <h1>1.23</h1>
+
+```
+
+## Currency formats
+
+Transphporm supports formatting currency to a locale-specific number of decimal places, digit separators and a currency symbol in the locale position.
+
+```php
+setlocale(LC_MONETARY, 'en_US.UTF-8');
+$xml = '
+<h1> </h1>
+';
+
+$tss = 'h1 {content: "11.234567"; format: currency}';
+
+$template = new \Transphporm\Builder($xml, $tss);
+
+echo $template->output()->body;
+```
+
+Prints:
+
+
+```html
+<h1>$11.23</h1>
 
 ```

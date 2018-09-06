@@ -1,3 +1,7 @@
+#### Example Index
+- [Preselect options in select list](#preselected-options-in-select-list)
+- [Preselected toggle buttons & adding classes](#Preselected-active-toggle-buttons-in-Bootstrap-CSS)
+
 ### Preselected options in select list
 
 With the following HTML:

@@ -16,9 +16,10 @@
     6. [Locales](https://github.com/Level-2/Transphporm/wiki/Locales)
     7. [Additional Modules](https://github.com/Level-2/Transphporm/wiki/Extra-Modules)
 
-3. Complete examples
+3. Examples
     1. [Building an entire page](https://github.com/Level-2/Transphporm/wiki/Building-an-entire-page)
-    2. [Build your own traditional template engine using TSS](https://github.com/Level-2/Transphporm/wiki/Build-your-own-traditional-template-engine-using-Transphporm)
+    2. [Extended conditionals]
+    3. [Build your own traditional template engine using TSS](https://github.com/Level-2/Transphporm/wiki/Build-your-own-traditional-template-engine-using-Transphporm)
     
 4. Customization
     1. [Properties](https://github.com/Level-2/Transphporm/wiki/custom-properties)

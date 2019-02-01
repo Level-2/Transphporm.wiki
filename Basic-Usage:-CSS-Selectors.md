@@ -257,6 +257,6 @@ table tr.list td[colspan="2"] {}
 Will match any td with a colspan of 2 that is in a tr with a class `list` and inside a `table` element
 
 
-## Unsupoorted selectors
+## Unsupported selectors
 
 Currently the CSS selectors `~` and `+` are not supported.

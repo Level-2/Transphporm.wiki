@@ -97,6 +97,14 @@ TSS
 .welcomemessage:data[loggedin=false] {content: "You are not logged in"; }
 ```
 
+## Logical _and_
+
+To create an _AND_ condition, combine both `:data` tests in one line:
+```css
+.adminmessage:data[loggedin=true]:data[isadmin=true] { content: "Admin Mode"; }
+```
+
+
 
 ## Conditions inside loops
 

@@ -104,7 +104,13 @@ To create an _AND_ condition, combine both `:data` tests in one line:
 .adminmessage:data[loggedin=true]:data[isadmin=true] { content: "Admin Mode"; }
 ```
 
+## Logical _or_
 
+To create an _OR_ condition, you can specify multiple selectors with the same properties:
+
+```css
+.adminmessage:data[isadmin=true], .adminmessage:data[ismoderator=true] { content: "Admin or moderator Mode"; }
+```
 
 ## Conditions inside loops
 

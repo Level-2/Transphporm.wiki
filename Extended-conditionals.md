@@ -1,6 +1,38 @@
 #### Example Index
+- [Select one option in a select list](#select-one-option-in-select-list)
 - [Preselect options in select list](#preselected-options-in-select-list)
 - [Preselected toggle buttons & adding classes](#preselected-active-toggle-buttons-in-bootstrap-css)
+
+### Select one option in select list
+HTML:
+```html
+    <select>
+        <option value="one">One</option>
+        <option value="two">Two</option>
+        <option value="tre">Three</option>
+    </select>
+```
+TSS:
+```css
+option[value=data(option)]:attr(selected) {
+    content: "selected";
+}
+```
+PHP data:
+```php
+$data["option"] = "two";
+
+$template = new Transphporm\Builder($xml, $tss);
+$output = $template->output($data)->body;
+```
+Output:
+```html
+    <select>
+        <option value="one">One</option>
+        <option value="two" selected>Two</option>
+        <option value="tre">Three</option>
+    </select>
+```
 
 ### Preselected options in select list
 
